@@ -1,0 +1,54 @@
+{# это шаблон сайта #}
+<!DOCTYPE htms>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>{% block title %} NEVIENOCHKA {% endblock %}</title>
+     
+     
+</head>
+<body bgcolor="#010101">
+
+{% block nav %}
+
+<!-- Верхняя панель навигации -->
+<nav style="background-color: #010101; padding: 15px 0; margin-bottom: 30px;">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+        <!-- Логотип -->
+        <div style="color: rgb(255, 255, 255); font-size: 24px; font-weight: bold;">
+            <img src="https://i.postimg.cc/rs8GJXWV/b6f10a89-7800-40c5-963e-95ba769a715d.jpg" width="100" align = left>
+        </div>
+        
+        <!-- Меню навигации -->
+        <ul style="display: flex; list-style: none; margin: 0; padding: 0; gap: 30px;">
+            <li><a href="/" style="color: white; text-decoration: none; font-size: 16px;">Главная</a></li>
+            <li><a href="/cat/menclothing" style="color: white; text-decoration: none; font-size: 16px;">мужская одежда</a></li>
+            <li><a href="/cat/womenclothing" style="color: white; text-decoration: none; font-size: 16px;">женская одежда</a></li>
+        </ul>
+        
+        <!-- Иконки действий -->
+        <div style="display: flex; gap: 20px;">
+            <a href="/basket" style="color: white; text-decoration: none; font-size: 16px;">🛒</a>
+            <a href="/proba" style="color: white; text-decoration: none; font-size: 16px;">👤</a>
+        </div>
+    </div>
+</nav>
+
+<!--</ul>
+    <li><a href="/">главная</a></if> лементы списка
+    <li><a href="/discountsandpromotions">скидки и акции</a></if>
+    <li><a href="/menclothing">мужская одежда</a></if>
+    <li><a href="/womenclothing">женская одежда</a></if>
+    <li><a href="/childrenclothing">детская одежда</a></if> 
+    -->
+    
+</ul>
+{% endblock %}
+
+{% block content%}
+
+{% endblock %}
+
+</body>
+</html>
